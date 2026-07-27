@@ -347,6 +347,15 @@ public:
     void enablePreProcess (bool);
 
 protected:
+    /** Reserves the Node's persistent MIDI output storage during graph
+        initialisation. This must not be called from process().
+    */
+    void reserveMidiOutputCapacity (int capacity)
+    {
+        jassert (! hasBeenProcessed.load (std::memory_order_relaxed));
+        midiBuffer.reserve (juce::jmax (0, capacity));
+    }
+
     /** Called once before playback begins for each node.
         Use this to allocate buffers etc.
         This step can be used to modify the topology of the graph (i.e. add/remove nodes).

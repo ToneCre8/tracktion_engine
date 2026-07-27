@@ -113,6 +113,9 @@ void PluginNode::prepareToPlay (const tracktion::graph::PlaybackInitialisationIn
     jassert (! isPrepared); // Is this being called multiple times?
 
     auto props = getNodeProperties();
+    const auto midiCapacity = juce::jmax (0, plugin->getMidiBufferCapacityHint (info.blockSize));
+    midiMessageArray.reserve (midiCapacity);
+    reserveMidiOutputCapacity (midiCapacity);
 
     if (props.latencyNumSamples > 0)
         automationAdjustmentTime = TimeDuration::fromSamples (-props.latencyNumSamples, sampleRate);

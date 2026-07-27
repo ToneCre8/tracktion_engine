@@ -31,6 +31,7 @@ struct MidiMessageArray
     void swapWith (MidiMessageArray& other) noexcept
     {
         std::swap (isAllNotesOff, other.isAllNotesOff);
+        std::swap (guaranteedCapacity, other.guaranteedCapacity);
         messages.swapWith (other.messages);
     }
 
@@ -240,6 +241,13 @@ struct MidiMessageArray
     void reserve (int size)
     {
         messages.ensureStorageAllocated (size);
+        guaranteedCapacity = std::max (guaranteedCapacity, size);
+    }
+
+    /** Returns the minimum number of messages known to fit without growth. */
+    int getGuaranteedCapacity() const noexcept
+    {
+        return guaranteedCapacity;
     }
 
     bool isAllNotesOff = false;
@@ -255,6 +263,7 @@ struct MidiMessageArray
 
 private:
     juce::Array<tracktion::engine::MidiMessageWithSource> messages;
+    int guaranteedCapacity = 0;
 };
 
 } // namespace tracktion::inline graph

@@ -439,6 +439,15 @@ public:
     /** Returns true if this plugin requires a constant audio buffer size (no variable-size blocks). */
     virtual bool needsConstantBufferSize()                              { return false; }
 
+    /** Returns a conservative upper bound for the number of MIDI messages
+        that may occupy this plugin's processing and Node output buffers in
+        one block. PluginNode uses this only during graph preparation.
+    */
+    virtual int getMidiBufferCapacityHint (int /*maximumBlockSize*/) const noexcept
+    {
+        return 0;
+    }
+
     /** Returns true if the plugin's backing file/DLL is missing (e.g. uninstalled VST). */
     virtual bool isMissing()                                            { return false; }
 
