@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['iconprog2_0',['IconProG2',['../classengine_1_1IconProG2.html',1,'engine']]],
+  ['idgenerator_1',['IDGenerator',['../classengine_1_1dawproject_1_1IDGenerator.html',1,'engine::dawproject']]],
+  ['idrefresolver_2',['IDRefResolver',['../classengine_1_1dawproject_1_1IDRefResolver.html',1,'engine::dawproject']]],
+  ['impulseresponseplugin_3',['ImpulseResponsePlugin',['../classengine_1_1ImpulseResponsePlugin.html',1,'engine']]],
+  ['indexentry_4',['IndexEntry',['../structengine_1_1legacy_1_1TracktionArchiveFile_1_1IndexEntry.html',1,'engine::legacy::TracktionArchiveFile']]],
+  ['inputdevice_5',['InputDevice',['../classengine_1_1InputDevice.html',1,'engine']]],
+  ['inputdeviceinstance_6',['InputDeviceInstance',['../classengine_1_1InputDeviceInstance.html',1,'engine']]],
+  ['inputprovider_7',['InputProvider',['../structengine_1_1InputProvider.html',1,'engine']]],
+  ['insertnode_8',['InsertNode',['../classengine_1_1InsertNode.html',1,'engine']]],
+  ['insertplugin_9',['InsertPlugin',['../classengine_1_1InsertPlugin.html',1,'engine']]],
+  ['insertsendnode_10',['InsertSendNode',['../classengine_1_1InsertSendNode.html',1,'engine']]],
+  ['intervallist_11',['IntervalList',['../structengine_1_1ReferencedMaterialList_1_1IntervalList.html',1,'engine::ReferencedMaterialList']]],
+  ['inverteffect_12',['InvertEffect',['../structengine_1_1InvertEffect.html',1,'engine']]],
+  ['iodevice_13',['iodevice',['../classtracktion_1_1engine_1_1IODevice.html',1,'tracktion::engine::IODevice'],['../classtracktion_1_1engine_1_1IODevice.html',1,'tracktion::IODevice']]],
+  ['iteminfo_14',['ItemInfo',['../structengine_1_1Clipboard_1_1ProjectItems_1_1ItemInfo.html',1,'engine::Clipboard::ProjectItems']]],
+  ['iterator_15',['Iterator',['../structengine_1_1SelectionManager_1_1Iterator.html',1,'engine::SelectionManager']]]
+];

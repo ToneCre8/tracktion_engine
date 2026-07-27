@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['gain_0',['gain',['../structtracktion_1_1engine_1_1ChannelMap_1_1Entry.html#a03d4390b5515b018d5259690e92df2fa',1,'tracktion::engine::ChannelMap::Entry::gain'],['../classengine_1_1AuxSendPlugin.html#a58f1b004c15feb4f46aa898c8cae2941',1,'engine::AuxSendPlugin::gain']]],
+  ['gain1_1',['gain1',['../structengine_1_1AudioFadeCurve_1_1CrossfadeLevels.html#a311875819bf3bbae466895b5915c6514',1,'engine::AudioFadeCurve::CrossfadeLevels']]],
+  ['gain2_2',['gain2',['../structengine_1_1AudioFadeCurve_1_1CrossfadeLevels.html#a40776c5dda9e17f9f96c00294274499d',1,'engine::AudioFadeCurve::CrossfadeLevels']]],
+  ['gaindb_3',['gaindb',['../classengine_1_1EnvelopeFollowerModifier.html#afdaf9a234d7a83c21c6e468601046112',1,'engine::EnvelopeFollowerModifier::gainDb'],['../structengine_1_1PatchBayPlugin_1_1Wire.html#a9b22e541257fd6a1c572047f3660b373',1,'engine::PatchBayPlugin::Wire::gainDb'],['../structengine_1_1SamplerPlugin_1_1SamplerSound.html#accb61163fd36edc212a64f310bbe90ed',1,'engine::SamplerPlugin::SamplerSound::gainDb']]],
+  ['gaindbparam_4',['gainDbParam',['../classengine_1_1EnvelopeFollowerModifier.html#a5b453c87ea0f3e8a60739dd2a4d5dd32',1,'engine::EnvelopeFollowerModifier']]],
+  ['gainlevel_5',['gainLevel',['../classengine_1_1AuxSendPlugin.html#a7b5a90bde21ba18d0065cab9963aab69',1,'engine::AuxSendPlugin']]],
+  ['gainparam_6',['gainParam',['../classengine_1_1ImpulseResponsePlugin.html#ad20e1ccf62642d71a61f3f9f7974f0fb',1,'engine::ImpulseResponsePlugin']]],
+  ['gate_7',['gate',['../classengine_1_1PatternGenerator.html#af383e01be875308d061e68e5822e27f3',1,'engine::PatternGenerator']]],
+  ['gates_8',['gates',['../structengine_1_1StepClip_1_1Pattern_1_1CachedPattern.html#a0d48d76e6ca0fc24cd5a3e2bdea20c42',1,'engine::StepClip::Pattern::CachedPattern']]],
+  ['generator_9',['generator',['../structengine_1_1PatternGenerator_1_1ProgressionItem.html#a4fd7efa8f8091f00acdecb5117c769b4',1,'engine::PatternGenerator::ProgressionItem']]],
+  ['genre_10',['genre',['../structengine_1_1Edit_1_1Metadata.html#a07abede67d03d3682688b24838a83811',1,'engine::Edit::Metadata']]],
+  ['gesturecount_11',['gestureCount',['../classengine_1_1AutomatableParameter.html#a34e0c108e68f83713f38c921a409d003',1,'engine::AutomatableParameter']]],
+  ['groove_5ftemplates_5f2_5fxml_12',['groove_templates_2_xml',['../namespaceengine_1_1TracktionBinaryData.html#af4401b3115a3aa320c7c03cd093132e7',1,'engine::TracktionBinaryData']]],
+  ['groove_5ftemplates_5f2_5fxmlsize_13',['groove_templates_2_xmlSize',['../namespaceengine_1_1TracktionBinaryData.html#abed8cee20ce47c053adf4b4a3e12d1fa',1,'engine::TracktionBinaryData']]],
+  ['groove_5ftemplates_5fxml_14',['groove_templates_xml',['../namespaceengine_1_1TracktionBinaryData.html#ad0ef6624e5c49513a507e23dca6fe0c6',1,'engine::TracktionBinaryData']]],
+  ['groove_5ftemplates_5fxmlsize_15',['groove_templates_xmlSize',['../namespaceengine_1_1TracktionBinaryData.html#a81f4c8146dfd9141491f706c1d6b1ae4',1,'engine::TracktionBinaryData']]],
+  ['groovestrength_16',['grooveStrength',['../structengine_1_1StepClip_1_1Channel.html#a5e24d504cfa0c23e623ae8c2df518423',1,'engine::StepClip::Channel']]],
+  ['groovetemplate_17',['grooveTemplate',['../structengine_1_1StepClip_1_1Channel.html#ae13afe619a030f1d5c2d4e580613c4d1',1,'engine::StepClip::Channel']]],
+  ['groovetemplatesuffix_18',['grooveTemplateSuffix',['../namespaceengine.html#a0e2ad1340bb7783f22b3584070048a44',1,'engine']]],
+  ['groovetemplatewildcard_19',['grooveTemplateWildCard',['../namespaceengine.html#a5f35c17cadcfd595e519b3f3372aaf03',1,'engine']]],
+  ['groovexmltag_20',['grooveXmlTag',['../classengine_1_1GrooveTemplate.html#ac293da11fe5ff0fce9bc5af6f842d8c2',1,'engine::GrooveTemplate']]],
+  ['grouped_21',['grouped',['../structengine_1_1Clipboard_1_1Clips_1_1ClipInfo.html#a9cfb89b744e44acd7796a9a3bc7b79a4',1,'engine::Clipboard::Clips::ClipInfo']]],
+  ['groupid_22',['groupID',['../classengine_1_1Clip.html#a1114299b16480d0c83c75e2a12ecb2b7',1,'engine::Clip']]]
+];
