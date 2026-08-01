@@ -151,12 +151,17 @@ const char* VolumeAndPanPlugin::xmlTypeName = "volume";
 void VolumeAndPanPlugin::initialise (const PluginInitialisationInfo& info)
 {
     refreshVCATrack();
-
-    setSmoothedValueTargets (info.startTime, true);
-
     smoothedGainL.reset (info.sampleRate, smoothingRampTimeSeconds);
     smoothedGainR.reset (info.sampleRate, smoothingRampTimeSeconds);
     smoothedGain.reset (info.sampleRate, smoothingRampTimeSeconds);
+    setSmoothedValueTargets (info.startTime, true);
+
+    // Initialisation is not a live parameter change. Starting the smoothers at
+    // their default linear zero would add an artificial fade to a newly
+    // created/restored track, including a neutral bounced Audio Element.
+    smoothedGainL.setCurrentAndTargetValue (smoothedGainL.getTargetValue());
+    smoothedGainR.setCurrentAndTargetValue (smoothedGainR.getTargetValue());
+    smoothedGain.setCurrentAndTargetValue (smoothedGain.getTargetValue());
 }
 
 void VolumeAndPanPlugin::initialiseWithoutStopping (const PluginInitialisationInfo&)
